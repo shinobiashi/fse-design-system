@@ -494,7 +494,6 @@
           "selfStretch": true
         },
         "spacing": {
-          "blockGap": true,
           "margin": true,
           "padding": true
         },
@@ -1699,12 +1698,22 @@
       "styles": [],
       "supports": {
         "color": {
-          "background": false,
+          "background": true,
+          "gradients": true,
           "text": true
         },
         "interactivity": true,
+        "spacing": {
+          "margin": true,
+          "padding": true
+        },
         "typography": {
-          "fontSize": true
+          "__experimentalFontFamily": true,
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "fontSize": true,
+          "textAlign": true
         }
       },
       "title": "Catalog Sorting",
@@ -1728,9 +1737,17 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": false,
         "color": {
           "background": true,
+          "gradients": true,
+          "link": true,
           "text": true
         },
         "html": false,
@@ -1738,12 +1755,22 @@
           "margin": true,
           "padding": true
         },
-        "typography": true
+        "typography": {
+          "__experimentalFontFamily": true,
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
+        }
       },
       "title": "Product Category Description",
       "usesContext": [
         "termId",
-        "termTaxonomy"
+        "termTaxonomy",
+        "taxonomy"
       ]
     },
     {
@@ -1780,9 +1807,17 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": false,
         "color": {
           "background": true,
+          "gradients": true,
+          "link": true,
           "text": true
         },
         "html": false,
@@ -1790,12 +1825,22 @@
           "margin": true,
           "padding": true
         },
-        "typography": true
+        "typography": {
+          "__experimentalFontFamily": true,
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
+        }
       },
       "title": "Product Category Title",
       "usesContext": [
         "termId",
-        "termTaxonomy"
+        "termTaxonomy",
+        "taxonomy"
       ]
     },
     {
@@ -3059,6 +3104,9 @@
           "default": "",
           "type": "string"
         },
+        "anchor": {
+          "type": "string"
+        },
         "categoryId": {
           "type": "number"
         },
@@ -3102,7 +3150,6 @@
           "type": "string"
         },
         "minHeight": {
-          "default": 500,
           "type": "number"
         },
         "overlayColor": {
@@ -3115,6 +3162,14 @@
         "previewCategory": {
           "default": null,
           "type": "object"
+        },
+        "verticalAlignment": {
+          "enum": [
+            "top",
+            "center",
+            "bottom"
+          ],
+          "type": "string"
         }
       },
       "category": "woocommerce",
@@ -3126,31 +3181,38 @@
       "name": "woocommerce/featured-category",
       "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/featured-items/featured-category/block.json",
       "parent": null,
-      "providesContext": [
-        "termId",
-        "termTaxonomy"
-      ],
+      "providesContext": [],
       "styles": [],
       "supports": {
         "__experimentalBorder": {
           "__experimentalDefaultControls": {
             "color": true,
             "radius": true,
+            "style": true,
             "width": true
           },
-          "__experimentalSkipSerialization": true,
           "color": true,
           "radius": true,
+          "style": true,
           "width": true
         },
         "align": [
           "wide",
           "full"
         ],
+        "allowedBlocks": true,
+        "anchor": true,
         "ariaLabel": true,
         "color": {
           "background": true,
+          "enableContrastChecker": false,
+          "gradients": true,
+          "link": true,
           "text": true
+        },
+        "dimensions": {
+          "aspectRatio": true,
+          "minHeight": true
         },
         "filter": {
           "duotone": true
@@ -3159,18 +3221,29 @@
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
+            "blockGap": true,
             "padding": true
           },
-          "__experimentalSkipSerialization": true,
+          "blockGap": true,
+          "margin": [
+            "top",
+            "bottom"
+          ],
           "padding": true
+        },
+        "typography": {
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true
         }
       },
       "title": "Featured Category",
       "usesContext": [
         "termId",
-        "termTaxonomy"
+        "termTaxonomy",
+        "taxonomy"
       ]
     },
     {
@@ -3179,6 +3252,9 @@
       "attributes": {
         "alt": {
           "default": "",
+          "type": "string"
+        },
+        "anchor": {
           "type": "string"
         },
         "contentAlign": {
@@ -3221,7 +3297,6 @@
           "type": "string"
         },
         "minHeight": {
-          "default": 500,
           "type": "number"
         },
         "overlayColor": {
@@ -3237,6 +3312,14 @@
         },
         "productId": {
           "type": "number"
+        },
+        "verticalAlignment": {
+          "enum": [
+            "top",
+            "center",
+            "bottom"
+          ],
+          "type": "string"
         }
       },
       "category": "woocommerce",
@@ -3255,21 +3338,31 @@
           "__experimentalDefaultControls": {
             "color": true,
             "radius": true,
+            "style": true,
             "width": true
           },
-          "__experimentalSkipSerialization": true,
           "color": true,
           "radius": true,
+          "style": true,
           "width": true
         },
         "align": [
           "wide",
           "full"
         ],
+        "allowedBlocks": true,
+        "anchor": true,
         "ariaLabel": true,
         "color": {
           "background": true,
+          "enableContrastChecker": false,
+          "gradients": true,
+          "link": true,
           "text": true
+        },
+        "dimensions": {
+          "aspectRatio": true,
+          "minHeight": true
         },
         "filter": {
           "duotone": true
@@ -3279,12 +3372,22 @@
           "clientNavigation": true
         },
         "multiple": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
+            "blockGap": true,
             "padding": true
           },
-          "__experimentalSkipSerialization": true,
+          "blockGap": true,
+          "margin": [
+            "top",
+            "bottom"
+          ],
           "padding": true
+        },
+        "typography": {
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true
         }
       },
       "title": "Featured Product",
@@ -4815,10 +4918,7 @@
       "name": "woocommerce/page-content-wrapper",
       "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/page-content-wrapper/block.json",
       "parent": null,
-      "providesContext": [
-        "postId",
-        "postType"
-      ],
+      "providesContext": [],
       "styles": [],
       "supports": {
         "html": false,
@@ -4962,7 +5062,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-average-rating",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/average-rating/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/average-rating/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -5083,14 +5183,6 @@
         "woocommerce/product-template"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -5110,7 +5202,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-button",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/button/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/button/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [
@@ -5144,7 +5236,9 @@
         "html": false,
         "interactivity": true,
         "spacing": {
-          "__experimentalSkipSerialization": true,
+          "__experimentalSkipSerialization": [
+            "padding"
+          ],
           "margin": true,
           "padding": true
         },
@@ -5198,6 +5292,9 @@
           "default": true,
           "type": "boolean"
         },
+        "isPreview": {
+          "type": "boolean"
+        },
         "showChildrenOnly": {
           "default": false,
           "type": "boolean"
@@ -5215,17 +5312,28 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": [
           "wide",
           "full"
         ],
         "color": {
-          "background": false,
+          "background": true,
+          "gradients": true,
           "link": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
+        },
+        "spacing": {
+          "margin": true,
+          "padding": true
         },
         "typography": {
           "fontSize": true,
@@ -5378,8 +5486,7 @@
         "dimensions",
         "queryContextIncludes",
         "collection",
-        "forcePageReload",
-        "__privateProductCollectionPreviewState"
+        "forcePageReload"
       ],
       "styles": [],
       "supports": {
@@ -5396,7 +5503,8 @@
       "title": "Product Collection",
       "usesContext": [
         "templateSlug",
-        "postId"
+        "postId",
+        "woocommerce/productCollection/referenceType"
       ]
     },
     {
@@ -5511,7 +5619,6 @@
             "margin": false,
             "padding": false
           },
-          "blockGap": true,
           "margin": true,
           "padding": true
         },
@@ -5863,9 +5970,34 @@
           "__experimentalSkipSerialization": true,
           "radius": true
         },
+        "__experimentalStyle": {
+          "spacing": {
+            "blockGap": "0.5em"
+          }
+        },
         "interactivity": true,
+        "layout": {
+          "allowEditing": false,
+          "allowInheriting": false,
+          "allowJustification": false,
+          "allowOrientation": false,
+          "allowSizingOnChildren": false,
+          "allowSwitching": false,
+          "allowVerticalAlignment": false,
+          "default": {
+            "flexWrap": "wrap",
+            "orientation": "horizontal",
+            "type": "flex"
+          }
+        },
         "spacing": {
-          "__experimentalSkipSerialization": true,
+          "__experimentalDefaultControls": {
+            "blockGap": true
+          },
+          "__experimentalSkipSerialization": [
+            "padding"
+          ],
+          "blockGap": true,
           "padding": true
         },
         "typography": {
@@ -6538,14 +6670,6 @@
           "default": "single",
           "type": "string"
         },
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -6577,7 +6701,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-image",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/image/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/image/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -6599,6 +6723,9 @@
           "clientNavigation": true
         },
         "spacing": {
+          "__experimentalSkipSerialization": [
+            "padding"
+          ],
           "margin": true,
           "padding": true
         },
@@ -6626,7 +6753,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-image-gallery",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/product-image-gallery/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/product-image-gallery/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -6655,7 +6782,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-meta",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/product-meta/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/product-meta/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -6838,18 +6965,6 @@
         "core/post-template"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -6866,7 +6981,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-price",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/price/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/price/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -6930,18 +7045,6 @@
         "core/post-template"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -6958,7 +7061,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-rating",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/rating/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/rating/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -6994,18 +7097,6 @@
         "woocommerce/single-product"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -7022,7 +7113,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-rating-counter",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/rating-counter/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/rating-counter/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -7058,18 +7149,6 @@
         "woocommerce/single-product"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
-        },
         "productId": {
           "default": 0,
           "type": "number"
@@ -7086,7 +7165,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-rating-stars",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/rating-stars/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/rating-stars/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -7134,14 +7213,24 @@
       "styles": [],
       "supports": {
         "color": {
-          "background": false,
+          "background": true,
+          "gradients": true,
           "text": true
         },
         "interactivity": {
           "clientNavigation": true
         },
+        "spacing": {
+          "margin": true,
+          "padding": true
+        },
         "typography": {
-          "fontSize": true
+          "__experimentalFontFamily": true,
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "fontSize": true,
+          "textAlign": true
         }
       },
       "title": "Product Results Count",
@@ -7903,21 +7992,21 @@
         "woocommerce/product-gallery"
       ],
       "attributes": {
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
+        "badgeContent": {
+          "type": "string"
         },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
+        "prefix": {
+          "type": "string"
         },
         "productId": {
           "default": 0,
           "type": "number"
+        },
+        "saleText": {
+          "type": "string"
+        },
+        "suffix": {
+          "type": "string"
         }
       },
       "category": "woocommerce-product-elements",
@@ -7927,7 +8016,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-sale-badge",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/sale-badge/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/sale-badge/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -7951,6 +8040,7 @@
           "clientNavigation": true
         },
         "spacing": {
+          "__experimentalSkipSerialization": true,
           "margin": true
         },
         "typography": {
@@ -8029,7 +8119,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-sku",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/sku/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/sku/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -8141,7 +8231,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-stock-indicator",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/stock-indicator/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/stock-indicator/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -8188,18 +8278,6 @@
           "default": false,
           "type": "boolean"
         },
-        "isDescendentOfQueryLoop": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductBlock": {
-          "default": false,
-          "type": "boolean"
-        },
-        "isDescendentOfSingleProductTemplate": {
-          "default": false,
-          "type": "boolean"
-        },
         "linkText": {
           "default": "",
           "type": "string"
@@ -8228,7 +8306,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/product-summary",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/summary/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/summary/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -8354,6 +8432,12 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": [
           "wide",
           "full"
@@ -8379,6 +8463,11 @@
           "allowVerticalAlignment": false
         },
         "reusable": false,
+        "shadow": true,
+        "spacing": {
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -8401,6 +8490,7 @@
         "displayLayout",
         "templateSlug",
         "postId",
+        "singleProduct",
         "queryContextIncludes",
         "collection",
         "__privateProductCollectionPreviewState"
@@ -8436,7 +8526,7 @@
       "dynamic": true,
       "keywords": [],
       "name": "woocommerce/product-title",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/title/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/title/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -8703,7 +8793,7 @@
         "WooCommerce"
       ],
       "name": "woocommerce/related-products",
-      "origin": "plugins/woocommerce/client/blocks/assets/js/atomic/blocks/product-elements/related-products/block.json",
+      "origin": "plugins/woocommerce/client/blocks/assets/js/blocks/product-elements-blocks/related-products/block.json",
       "parent": null,
       "providesContext": [],
       "styles": [],
@@ -8851,11 +8941,34 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": [
           "wide",
           "full"
         ],
-        "interactivity": true
+        "color": {
+          "__experimentalDefaultControls": {
+            "background": true
+          },
+          "background": true,
+          "gradients": true,
+          "text": false
+        },
+        "interactivity": true,
+        "listView": true,
+        "shadow": true,
+        "spacing": {
+          "margin": [
+            "top",
+            "bottom"
+          ],
+          "padding": true
+        }
       },
       "title": "Product",
       "usesContext": [
@@ -9008,5 +9121,5 @@
     }
   ],
   "repo": "woocommerce/woocommerce",
-  "version": "11.2.1"
+  "version": "11.3.0"
 }
