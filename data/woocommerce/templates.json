@@ -4,11 +4,9 @@
     "parts/checkout-header": [
       {
         "attrs": {
-          "area": "header",
           "layout": {
             "type": "constrained"
-          },
-          "tagName": "header"
+          }
         },
         "children": [
           {
@@ -1277,5 +1275,5 @@
       }
     ]
   },
-  "version": "11.2.1"
+  "version": "11.3.1"
 }
