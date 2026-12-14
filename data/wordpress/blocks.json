@@ -68,7 +68,10 @@
         },
         "color": {
           "background": true,
-          "gradients": true
+          "button": true,
+          "gradients": true,
+          "heading": true,
+          "link": true
         },
         "contentRole": true,
         "html": false,
@@ -155,6 +158,9 @@
         },
         "align": false,
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "background": true,
           "gradients": true
@@ -185,7 +191,8 @@
           ],
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
-          "fontSize": true
+          "fontSize": true,
+          "lineHeight": true
         },
         "visibility": false
       },
@@ -234,9 +241,15 @@
           "style": true,
           "width": true
         },
+        "background": {
+          "gradient": true
+        },
         "color": {
           "background": true,
-          "gradients": true
+          "button": true,
+          "gradients": true,
+          "heading": true,
+          "link": true
         },
         "contentRole": true,
         "html": false,
@@ -312,10 +325,19 @@
           "style": true,
           "width": true
         },
+        "__experimentalOnEnter": true,
         "allowedBlocks": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "background": true,
-          "gradients": true
+          "button": true,
+          "gradients": true,
+          "heading": true,
+          "link": true
         },
         "contentRole": true,
         "html": false,
@@ -392,6 +414,15 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -400,6 +431,9 @@
           },
           "gradients": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true
         },
         "html": false,
         "interactivity": {
@@ -477,6 +511,14 @@
       "supports": {
         "align": true,
         "anchor": true,
+        "color": {
+          "__experimentalDefaultControls": {
+            "link": true
+          },
+          "background": false,
+          "link": true,
+          "text": false
+        },
         "interactivity": {
           "clientNavigation": true
         },
@@ -546,6 +588,9 @@
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": {
+          "__experimentalSkipSerialization": true
+        },
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -595,7 +640,8 @@
         "interactivity": {
           "clientNavigation": true
         },
-        "renaming": false
+        "renaming": false,
+        "visibility": false
       },
       "title": "Pattern",
       "usesContext": []
@@ -652,6 +698,9 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -779,6 +828,12 @@
         "align": false,
         "alignWide": false,
         "anchor": true,
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -880,6 +935,15 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -888,6 +952,10 @@
           "text": false
         },
         "contentRole": true,
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
@@ -900,6 +968,7 @@
           }
         },
         "listView": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true
@@ -1052,6 +1121,15 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1065,6 +1143,7 @@
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -1084,7 +1163,8 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "fontSize": true,
-          "lineHeight": true
+          "lineHeight": true,
+          "textColumns": true
         }
       },
       "title": "Terms List",
@@ -1125,6 +1205,15 @@
           "wide"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1134,9 +1223,14 @@
           "gradients": true,
           "text": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -1215,6 +1309,15 @@
         "__experimentalOnEnter": true,
         "allowedBlocks": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1310,6 +1413,15 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1319,6 +1431,10 @@
           "gradients": true,
           "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
@@ -1407,6 +1523,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1473,12 +1592,17 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
+          "heading": true,
           "link": true
         },
         "html": false,
@@ -1548,6 +1672,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1613,6 +1740,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1677,6 +1807,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1813,12 +1946,22 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "link": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
           "heading": true,
           "link": true
@@ -1875,8 +2018,17 @@
       ],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": true,
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -1898,6 +2050,11 @@
           }
         },
         "reusable": false,
+        "spacing": {
+          "blockGap": true,
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -1935,7 +2092,16 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -1948,6 +2114,12 @@
           "clientNavigation": true
         },
         "reusable": false,
+        "spacing": {
+          "__experimentalDefaultControls": {
+            "padding": false
+          },
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -1985,6 +2157,9 @@
       "styles": [],
       "supports": {
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -2043,7 +2218,19 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "gradient": true
+          },
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -2056,6 +2243,12 @@
           "clientNavigation": true
         },
         "reusable": false,
+        "spacing": {
+          "__experimentalDefaultControls": {
+            "padding": false
+          },
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -2116,6 +2309,9 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -2277,6 +2473,7 @@
           "style": true,
           "width": true
         },
+        "__experimentalOnEnter": true,
         "align": true,
         "allowedBlocks": true,
         "anchor": true,
@@ -2285,19 +2482,23 @@
             "gradients"
           ],
           "background": false,
+          "button": true,
           "enableContrastChecker": false,
           "heading": true,
+          "link": true,
           "text": true
         },
         "dimensions": {
-          "aspectRatio": true
+          "aspectRatio": true,
+          "minWidth": true
         },
         "filter": {
           "duotone": true
         },
         "html": false,
         "interactivity": {
-          "clientNavigation": true
+          "clientNavigation": true,
+          "interactive": true
         },
         "layout": {
           "allowJustification": false
@@ -2380,13 +2581,27 @@
         ],
         "allowedBlocks": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
+          "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
@@ -2395,6 +2610,7 @@
         "layout": {
           "allowEditing": false
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -2468,11 +2684,16 @@
       "supports": {
         "align": true,
         "anchor": true,
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": {
           "clientNavigation": true
         },
         "spacing": {
-          "margin": true
+          "margin": true,
+          "padding": true
         }
       },
       "title": "Embed",
@@ -2551,6 +2772,15 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -2560,10 +2790,28 @@
           "link": true,
           "text": false
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": true,
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
+        },
+        "typography": {
+          "__experimentalDefaultControls": {
+            "fontSize": true
+          },
+          "__experimentalFontFamily": true,
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
         }
       },
       "title": "File",
@@ -2598,6 +2846,15 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "link": true,
@@ -2607,6 +2864,10 @@
           "link": true,
           "text": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "inserter": false,
         "interactivity": {
@@ -2614,6 +2875,7 @@
         },
         "multiple": false,
         "reusable": false,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -2770,24 +3032,46 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "background": true,
           "gradients": true,
           "text": false
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
+        "filter": {
+          "duotone": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "layout": {
-          "allowEditing": false,
+          "allowEditing": true,
           "allowInheriting": false,
+          "allowJustification": false,
+          "allowOrientation": false,
+          "allowSizingOnChildren": true,
           "allowSwitching": false,
+          "allowVerticalAlignment": false,
+          "allowWrap": false,
           "default": {
             "type": "flex"
           }
         },
         "listView": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true,
@@ -2868,7 +3152,6 @@
           "width": true
         },
         "__experimentalOnEnter": true,
-        "__experimentalOnMerge": true,
         "__experimentalSettings": true,
         "align": [
           "wide",
@@ -2916,7 +3199,10 @@
             "blockGap": true,
             "padding": true
           },
-          "blockGap": true,
+          "blockGap": [
+            "horizontal",
+            "vertical"
+          ],
           "margin": [
             "top",
             "bottom"
@@ -2934,7 +3220,8 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "fontSize": true,
-          "lineHeight": true
+          "lineHeight": true,
+          "textColumns": true
         }
       },
       "title": "Group",
@@ -2985,6 +3272,16 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundClip": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "className": true,
         "color": {
           "__experimentalDefaultControls": {
@@ -2994,9 +3291,14 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -3020,7 +3322,9 @@
           "fitText": true,
           "fontSize": true,
           "lineHeight": true,
-          "textAlign": true
+          "textAlign": true,
+          "textIndent": true,
+          "textShadow": true
         }
       },
       "title": "Heading",
@@ -3054,12 +3358,42 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "__experimentalDefaultControls": {
+            "color": false,
+            "radius": false,
+            "style": false,
+            "width": false
+          },
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "reusable": false,
+        "shadow": true,
+        "spacing": {
+          "__experimentalDefaultControls": {
+            "margin": false,
+            "padding": false
+          },
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -3175,6 +3509,12 @@
         "ariaLabel": {
           "__experimentalSkipSerialization": true
         },
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -3187,13 +3527,20 @@
             "width": true
           },
           "__experimentalSkipSerialization": [
-            "width"
+            "width",
+            "minWidth",
+            "minHeight"
           ],
+          "minHeight": true,
+          "minWidth": true,
           "width": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
+        },
+        "shadow": {
+          "__experimentalSkipSerialization": true
         },
         "spacing": {
           "__experimentalDefaultControls": {
@@ -3390,8 +3737,23 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -3401,10 +3763,15 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -3523,6 +3890,15 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -3532,11 +3908,16 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "layout": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true
@@ -3650,7 +4031,20 @@
         "__experimentalOnMerge": true,
         "__experimentalSlashInserter": true,
         "__unstablePasteTextInline": true,
+        "align": [
+          "wide",
+          "full"
+        ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -3659,11 +4053,16 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "listView": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -3722,6 +4121,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "className": false,
         "color": {
           "__experimentalDefaultControls": {
@@ -3735,6 +4139,7 @@
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -3795,6 +4200,15 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "className": true,
         "color": {
           "background": true,
@@ -3802,9 +4216,15 @@
           "link": true,
           "text": false
         },
+        "contentRole": true,
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -3864,6 +4284,15 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -3871,7 +4300,15 @@
           },
           "gradients": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
+        "interactivity": {
+          "clientNavigation": true
+        },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -3994,19 +4431,33 @@
         ],
         "allowedBlocks": true,
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
           "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
+        "filter": {
+          "duotone": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -4086,7 +4537,7 @@
         }
       },
       "category": "design",
-      "description": "Content before this block will be shown in the excerpt on your archives page.",
+      "description": "Content before this block is shown in the excerpt on blog and archive pages. Where a theme shows the full content instead, visitors get a “Read more” link to the rest of the post.",
       "dynamic": false,
       "keywords": [
         "read more"
@@ -4364,7 +4815,7 @@
           "lineHeight": true
         }
       },
-      "title": "Custom Link",
+      "title": "Navigation Link",
       "usesContext": [
         "textColor",
         "customTextColor",
@@ -4413,6 +4864,12 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -4420,10 +4877,16 @@
           },
           "gradients": false
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "padding": true
           },
+          "margin": true,
           "padding": true
         },
         "typography": {
@@ -4505,6 +4968,9 @@
           "clientNavigation": true
         },
         "reusable": false,
+        "shadow": {
+          "__experimentalSkipSerialization": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -4600,6 +5066,15 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -4612,11 +5087,16 @@
           "text": true
         },
         "contentRole": true,
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "reusable": false,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -4696,6 +5176,7 @@
       "supports": {
         "__experimentalToolbar": false,
         "anchor": true,
+        "contentRole": true,
         "html": false,
         "inserter": false,
         "interactivity": {
@@ -4770,6 +5251,12 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "backgroundClip": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "className": false,
         "color": {
           "__experimentalDefaultControls": {
@@ -4779,9 +5266,14 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -4807,7 +5299,8 @@
           "lineHeight": true,
           "textAlign": true,
           "textColumns": true,
-          "textIndent": true
+          "textIndent": true,
+          "textShadow": true
         }
       },
       "title": "Paragraph",
@@ -4934,9 +5427,17 @@
           "style": true,
           "width": true
         },
-        "__experimentalExposeControlsToChildren": true,
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -4945,7 +5446,12 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "interactivity": true,
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -4965,9 +5471,11 @@
       "ancestor": null,
       "attributes": {
         "album": {
+          "role": "content",
           "type": "string"
         },
         "artist": {
+          "role": "content",
           "type": "string"
         },
         "blob": {
@@ -4975,21 +5483,27 @@
           "type": "string"
         },
         "id": {
+          "role": "content",
           "type": "number"
         },
         "image": {
+          "role": "content",
           "type": "string"
         },
         "imageAlt": {
+          "role": "content",
           "type": "string"
         },
         "length": {
+          "role": "content",
           "type": "string"
         },
         "src": {
+          "role": "content",
           "type": "string"
         },
         "title": {
+          "role": "content",
           "type": "string"
         },
         "type": {
@@ -5147,6 +5661,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -5174,7 +5691,9 @@
           "__experimentalTextTransform": true,
           "fontSize": true,
           "lineHeight": true,
-          "textAlign": true
+          "textAlign": true,
+          "textColumns": true,
+          "textIndent": true
         }
       },
       "title": "Author Biography",
@@ -5221,6 +5740,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -5280,6 +5804,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -5342,14 +5869,28 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
           "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "spacing": {
@@ -5360,6 +5901,7 @@
           "__experimentalDefaultControls": {
             "fontSize": true
           },
+          "__experimentalFontFamily": true,
           "__experimentalFontStyle": true,
           "__experimentalFontWeight": true,
           "__experimentalLetterSpacing": true,
@@ -5488,18 +6030,21 @@
             "background": false,
             "text": false
           },
+          "button": true,
           "gradients": true,
           "heading": true,
           "link": true
         },
         "dimensions": {
-          "minHeight": true
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "layout": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -5520,7 +6065,8 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "fontSize": true,
-          "lineHeight": true
+          "lineHeight": true,
+          "textAlign": true
         }
       },
       "title": "Content",
@@ -5570,6 +6116,9 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -5649,6 +6198,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -5658,10 +6212,15 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -5764,6 +6323,7 @@
           "__experimentalSkipSerialization": true,
           "color": true,
           "radius": true,
+          "style": true,
           "width": true
         },
         "align": [
@@ -5839,15 +6399,51 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "__experimentalDefaultControls": {
+            "color": false,
+            "radius": false,
+            "style": false,
+            "width": false
+          },
+          "__experimentalSkipSerialization": true,
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "anchor": true,
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "link": true
+        },
+        "dimensions": {
+          "__experimentalSkipSerialization": true,
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "reusable": false,
+        "shadow": {
+          "__experimentalSkipSerialization": true
+        },
+        "spacing": {
+          "__experimentalDefaultControls": {
+            "margin": false,
+            "padding": false
+          },
+          "__experimentalSkipSerialization": true,
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -5896,13 +6492,28 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
+          "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
@@ -5910,6 +6521,7 @@
         },
         "layout": true,
         "reusable": false,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true,
@@ -5993,6 +6605,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6002,10 +6619,15 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -6065,6 +6687,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6072,10 +6699,15 @@
           },
           "gradients": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -6162,6 +6794,15 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6171,10 +6812,15 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -6189,6 +6835,7 @@
           "__experimentalLetterSpacing": true,
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
+          "fitText": true,
           "fontSize": true,
           "lineHeight": true,
           "textAlign": true
@@ -6233,16 +6880,27 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
-          "gradients": true
+          "gradients": true,
+          "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -6331,11 +6989,13 @@
           "link": true
         },
         "dimensions": {
-          "minHeight": true
+          "minHeight": true,
+          "minWidth": true
         },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -6350,9 +7010,11 @@
           "__experimentalLetterSpacing": true,
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
+          "__experimentalWritingMode": true,
           "fontSize": true,
           "lineHeight": true,
-          "textAlign": true
+          "textAlign": true,
+          "textIndent": true
         }
       },
       "title": "Pullquote",
@@ -6409,7 +7071,10 @@
         "anchor": true,
         "html": false,
         "interactivity": true,
-        "layout": true
+        "layout": true,
+        "spacing": {
+          "blockGap": true
+        }
       },
       "title": "Query Loop",
       "usesContext": [
@@ -6433,17 +7098,43 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": true,
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
+          "button": true,
           "gradients": true,
+          "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
         "reusable": false,
+        "shadow": true,
+        "spacing": {
+          "__experimentalDefaultControls": {
+            "margin": false,
+            "padding": false
+          },
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -6496,8 +7187,23 @@
       ],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "__experimentalDefaultControls": {
+            "color": false,
+            "radius": false,
+            "style": false,
+            "width": false
+          },
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": true,
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6519,6 +7225,11 @@
           }
         },
         "reusable": false,
+        "spacing": {
+          "blockGap": true,
+          "margin": true,
+          "padding": true
+        },
         "typography": {
           "__experimentalDefaultControls": {
             "fontSize": true
@@ -6560,6 +7271,9 @@
       "styles": [],
       "supports": {
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -6617,6 +7331,9 @@
       "styles": [],
       "supports": {
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -6671,6 +7388,9 @@
       "styles": [],
       "supports": {
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true
@@ -6756,6 +7476,9 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6829,6 +7552,11 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -6836,10 +7564,15 @@
           },
           "gradients": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -6941,6 +7674,7 @@
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
           "heading": true,
           "link": true
@@ -6949,7 +7683,8 @@
           "__experimentalDefaultControls": {
             "minHeight": false
           },
-          "minHeight": true
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
@@ -6958,6 +7693,7 @@
         "layout": {
           "allowEditing": false
         },
+        "shadow": true,
         "spacing": {
           "blockGap": true,
           "margin": true,
@@ -6973,6 +7709,7 @@
           "__experimentalLetterSpacing": true,
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
+          "__experimentalWritingMode": true,
           "fontSize": true,
           "lineHeight": true
         }
@@ -7009,17 +7746,28 @@
           },
           "color": true,
           "radius": true,
+          "style": true,
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "gradients": true,
           "text": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "padding": true
@@ -7116,16 +7864,26 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "background": true,
           "gradients": true,
           "link": true,
           "text": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -7203,6 +7961,7 @@
           "__experimentalSkipSerialization": true,
           "color": true,
           "radius": true,
+          "style": true,
           "width": true
         },
         "align": [
@@ -7211,6 +7970,10 @@
           "right"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -7219,10 +7982,19 @@
           "__experimentalSkipSerialization": true,
           "gradients": true
         },
+        "dimensions": {
+          "__experimentalSkipSerialization": true,
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": true,
+        "shadow": {
+          "__experimentalSkipSerialization": true
+        },
         "spacing": {
-          "margin": true
+          "margin": true,
+          "padding": true
         },
         "typography": {
           "__experimentalDefaultControls": {
@@ -7459,6 +8231,11 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -7467,10 +8244,15 @@
           "gradients": true
         },
         "contentRole": true,
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -7490,6 +8272,7 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "__experimentalWritingMode": true,
+          "fitText": true,
           "fontSize": true,
           "lineHeight": true,
           "textAlign": true
@@ -7550,6 +8333,11 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -7559,10 +8347,15 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -7582,6 +8375,7 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "__experimentalWritingMode": true,
+          "fitText": true,
           "fontSize": true,
           "lineHeight": true,
           "textAlign": true
@@ -7728,6 +8522,9 @@
           "right"
         ],
         "anchor": true,
+        "background": {
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": false
@@ -7751,6 +8548,7 @@
           }
         },
         "listView": true,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true,
@@ -7845,6 +8643,12 @@
           "width": true
         },
         "ariaLabel": true,
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -7865,6 +8669,9 @@
           }
         },
         "lock": false,
+        "shadow": {
+          "__experimentalSkipSerialization": true
+        },
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true,
@@ -7878,7 +8685,11 @@
         },
         "typography": {
           "__experimentalFontFamily": true,
-          "fontSize": true
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
         },
         "visibility": false
       },
@@ -7910,17 +8721,36 @@
       ],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
           "background": true,
+          "button": true,
+          "heading": true,
+          "link": true,
           "text": true
         },
         "html": false,
         "layout": true,
+        "shadow": true,
         "spacing": {
           "blockGap": true,
           "padding": true
@@ -7931,7 +8761,13 @@
             "fontSize": true
           },
           "__experimentalFontFamily": true,
-          "fontSize": true
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
         },
         "visibility": false
       },
@@ -7964,24 +8800,44 @@
           "style": true,
           "width": true
         },
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
           "background": true,
+          "button": true,
           "heading": true,
           "link": true,
           "text": true
         },
+        "dimensions": {
+          "minHeight": true
+        },
         "html": false,
         "lock": false,
+        "shadow": true,
         "spacing": {
           "padding": true
         },
         "typography": {
           "__experimentalFontFamily": true,
-          "fontSize": true
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextDecoration": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
         },
         "visibility": false
       },
@@ -8047,13 +8903,22 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalSkipSerialization": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
-          "__experimentalSkipSerialization": true,
-          "gradients": true
+          "__experimentalSkipSerialization": [
+            "text",
+            "background",
+            "gradients"
+          ],
+          "gradients": true,
+          "link": true
         },
         "interactivity": {
           "clientNavigation": true
@@ -8074,10 +8939,14 @@
           "__experimentalFontStyle": true,
           "__experimentalFontWeight": true,
           "__experimentalLetterSpacing": true,
+          "__experimentalSkipSerialization": [
+            "textAlign"
+          ],
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "fontSize": true,
-          "lineHeight": true
+          "lineHeight": true,
+          "textAlign": true
         }
       },
       "title": "Table",
@@ -8109,21 +8978,42 @@
       "providesContext": [],
       "styles": [],
       "supports": {
+        "__experimentalBorder": {
+          "color": true,
+          "radius": true,
+          "style": true,
+          "width": true
+        },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
           "background": true,
+          "button": true,
+          "heading": true,
+          "link": true,
           "text": true
+        },
+        "dimensions": {
+          "minWidth": true
         },
         "html": false,
         "interactivity": true,
         "layout": {
           "allowEditing": false
         },
+        "shadow": true,
         "spacing": {
           "blockGap": true,
           "margin": true,
@@ -8131,7 +9021,12 @@
         },
         "typography": {
           "__experimentalFontFamily": true,
-          "fontSize": true
+          "__experimentalFontStyle": true,
+          "__experimentalFontWeight": true,
+          "__experimentalLetterSpacing": true,
+          "__experimentalTextTransform": true,
+          "fontSize": true,
+          "lineHeight": true
         }
       },
       "title": "Tabs",
@@ -8200,10 +9095,29 @@
         },
         "align": true,
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
+        "color": {
+          "__experimentalDefaultControls": {
+            "background": true,
+            "link": true
+          },
+          "background": true,
+          "link": true,
+          "text": false
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -8296,6 +9210,11 @@
           "width": true
         },
         "anchor": true,
+        "background": {
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -8303,11 +9222,17 @@
           },
           "gradients": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
+          "margin": true,
           "padding": true
         },
         "typography": {
@@ -8321,13 +9246,15 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "fontSize": true,
-          "lineHeight": true
+          "lineHeight": true,
+          "textAlign": true
         }
       },
       "title": "Term Count",
       "usesContext": [
         "termId",
-        "taxonomy"
+        "taxonomy",
+        "termData"
       ]
     },
     {
@@ -8361,6 +9288,14 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -8368,10 +9303,15 @@
           },
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "margin": true,
           "padding": true
@@ -8441,6 +9381,15 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true,
+            "gradient": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
@@ -8450,11 +9399,17 @@
           "gradients": true,
           "link": true
         },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
+        },
         "html": false,
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
+          "margin": true,
           "padding": true
         },
         "typography": {
@@ -8505,13 +9460,27 @@
           "full"
         ],
         "anchor": true,
+        "background": {
+          "__experimentalDefaultControls": {
+            "backgroundImage": true
+          },
+          "backgroundImage": true,
+          "backgroundSize": true,
+          "gradient": true
+        },
         "color": {
           "__experimentalDefaultControls": {
             "background": true,
             "text": true
           },
+          "button": true,
           "gradients": true,
+          "heading": true,
           "link": true
+        },
+        "dimensions": {
+          "minHeight": true,
+          "minWidth": true
         },
         "html": false,
         "interactivity": {
@@ -8519,6 +9488,7 @@
         },
         "layout": true,
         "reusable": false,
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "blockGap": true,
@@ -8597,7 +9567,12 @@
         "anchor": true,
         "html": false,
         "interactivity": true,
-        "layout": true
+        "layout": true,
+        "spacing": {
+          "blockGap": true,
+          "margin": true,
+          "padding": true
+        }
       },
       "title": "Terms Query",
       "usesContext": [
@@ -8695,11 +9670,13 @@
           "__experimentalDefaultControls": {
             "minHeight": false
           },
-          "minHeight": true
+          "minHeight": true,
+          "minWidth": true
         },
         "interactivity": {
           "clientNavigation": true
         },
+        "shadow": true,
         "spacing": {
           "__experimentalDefaultControls": {
             "margin": false,
@@ -8719,9 +9696,12 @@
           "__experimentalTextDecoration": true,
           "__experimentalTextTransform": true,
           "__experimentalWritingMode": true,
+          "fitText": true,
           "fontSize": true,
           "lineHeight": true,
-          "textAlign": true
+          "textAlign": true,
+          "textColumns": true,
+          "textIndent": true
         }
       },
       "title": "Poetry",
@@ -8796,8 +9776,20 @@
       "supports": {
         "align": true,
         "anchor": true,
+        "dimensions": {
+          "__experimentalSkipSerialization": true,
+          "minHeight": true,
+          "minWidth": true
+        },
+        "filter": {
+          "duotone": true
+        },
         "interactivity": {
-          "clientNavigation": true
+          "clientNavigation": true,
+          "interactive": true
+        },
+        "shadow": {
+          "__experimentalSkipSerialization": true
         },
         "spacing": {
           "__experimentalDefaultControls": {
@@ -8839,5 +9831,5 @@
     }
   ],
   "repo": "WordPress/wordpress-develop",
-  "version": "7.1.3"
+  "version": "7.2.0"
 }
